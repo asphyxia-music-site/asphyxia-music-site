@@ -1,0 +1,17 @@
+
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+:root {
+  --bg: #0b0b0f;
+  --card: #13131a;
+  --text: #e5e7eb;
+  --muted: #9ca3af;
+  --accent: #6ee7b7;
+}
+html, body { background: var(--bg); color: var(--text); }
+.card { background: var(--card); border-radius: 1rem; box-shadow: 0 10px 30px rgba(0,0,0,.25); }
+.btn { @apply px-4 py-2 rounded-2xl font-semibold; background: var(--text); color: #111; }
+.btn-ghost { background: transparent; border: 1px solid var(--muted); color: var(--text); }
+a { text-decoration: none; }
